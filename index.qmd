@@ -1,0 +1,29 @@
+---
+title: Travel
+headingid: travel
+homepage: true
+---
+
+::: {.journeys}
+
+::: {.journey}
+[II]{.folio}
+
+## [Hendricks County](travel/hendricks-county/index.html)
+
+*Notes from Dad’s House*
+
+[Indiana, USA]{.location} [December 2026 – January 2027]{.when}
+:::
+
+::: {.journey}
+[I]{.folio}
+
+## [Mousehole](travel/mousehole/index.html)
+
+*Six days in Cornwall*
+
+[Cornwall, England]{.location} [August 2023]{.when}
+:::
+
+:::

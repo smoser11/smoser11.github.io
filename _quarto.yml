@@ -1,0 +1,22 @@
+project:
+  type: default
+  render:
+    - index.qmd
+    - travel/*/index.qmd
+    - travel/*/essays/*.qmd
+    - "!**/_*.qmd"
+
+lang: en-GB
+format:
+  html:
+    minimal: true
+    theme: none
+    template: _templates/page.html
+    section-divs: false
+    fig-responsive: false
+    fig-cap-location: bottom
+    anchor-sections: false
+    wrap: none
+    html-math-method: plain
+    link-external-icon: false
+    email-obfuscation: none

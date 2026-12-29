@@ -1,0 +1,9 @@
+### Day Month Year — Title
+
+Opening paragraph.
+
+::: {.column-margin}
+A later thought about the next paragraph.
+:::
+
+The paragraph being commented on.

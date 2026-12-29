@@ -1,0 +1,9 @@
+/.quarto/
+**/.DS_Store
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+**/_private/
+**/_drafts/
+**/*_files/

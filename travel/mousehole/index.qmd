@@ -1,0 +1,145 @@
+---
+title: Travel to Mousehole
+place: Cornwall, England
+subtitle: August 2023
+headingid: traveltomousehole
+prefix: ../../
+---
+
+::: {.day-links}
+[Day 1](#day1) · [Day 2](#day2) · [Day 3](#day3) · [Day 4](#day4) · [Day 5](#day5) · [Day 6](#day6)
+:::
+
+## Day 1 {#day1}
+
+On the seven-hour train ride:
+
+1. Overheard: (young girl) “May I have cheese, please?”; (reply inaudible); (young girl) “I DON’T LIKE CHEESE!”
+1. Last leg of trip was 3 hours on a fully packed train. I always try to reserve a seat. And I did this time (D 88, I still remember). I find the seat and there is someone sitting there so I say ‘excuse me, I think you’re sitting in my seat.’ And the lady says loudly “there are no reserved seats.” I start fumbling in my pocket for my ticket with assigned seating, but before I can show her she follows up with “and I’m six months pregnant.” “Oh wow! You trumped me with that last one!” I say and leave to stand near the exits until a seat becomes available. I felt bad after the encounter. I felt like she thought I was trying to get one over on her and she was broadcasting this opinion.
+
+I got in around 7pm today. The sun goes down very late in the summer so I took some photos of the harbour. It was full of floating boats and waves crashing into the barrier walls.
+
+<figure>
+<a href="../../20230805_111909.jpg"><img src="../../20230805_111909.jpg" alt="Boats afloat in Mousehole harbour below the stone cottages" loading="lazy"></a>
+</figure>
+
+The only deli selling fresh vegetables closes at 4pm, so I had a light dinner, which is good for me.
+
+## Day 2 {#day2}
+
+Today the entire harbor is dry! Today I learned that tides go in and out daily. Thank goodness! Otherwise I was worried about the harbor!
+
+<figure>
+<a href="../../20230803_124456.jpg"><img src="../../20230803_124456.jpg" alt="Boats on the exposed harbour bed at low tide" loading="lazy"></a>
+<figcaption>I guess as the tide went out it pulled all the strung up boats out and formed an odd patter of boats on sand and an array of ropes tying them to shore.</figcaption>
+</figure>
+
+## Day 3 {#day3}
+
+I’m feeling refreshed. This is me at breakfast time:
+
+<figure>
+<a href="../../IMG_2338.JPG"><img src="../../IMG_2338.JPG" alt="Scott at breakfast in the cottage" loading="lazy"></a>
+<figcaption>Is that 'refreshed?!'  Sadly, for me, likely so :)</figcaption>
+</figure>
+
+I was going to go on a big hike to the south, but decided to stay in the harbor area and write postcards. On the way to the shop I learned that Mousehole has a bell-tower. Like a clock tower that chimes every hour. In Oxford – and even in Nottingham – there are church bells that ring on the hour/ on the quarter hour. But those are religious. This clock tower appears secular. At the post card shop I learned there is a Mobile Post Office that visits the village once a week for about an hour. Just my luck that it was here, then. So I bought stamps and took a selfie:
+
+<figure>
+<a href="../../20230803_125227.jpg"><img src="../../20230803_125227.jpg" alt="Scott beside the open red mobile Post Office van" loading="lazy"></a>
+<figcaption>Yes. That is a walk-in mobile Post Office in the back of a van.  The lady working there both sells stamps and drives the van from town to town!</figcaption>
+</figure>
+
+On the walk back, I passed a cottage called ‘Peppercorn.’ <a href="#fn:1" id="fnref:1" title="see footnote" class="footnote"><sup>1</sup></a> I cannot understand this property.
+
+<figure>
+<a href="../../20230805_171834.jpg"><img src="../../20230805_171834.jpg" alt="Peppercorn cottage with figures and trinkets at the front" loading="lazy"></a>
+<figcaption>What is this place?!</figcaption>
+</figure>
+
+The front looks to be a souvenir shop and/or art studio. There are *loads* of small figurines, trinkets, and hippy-symbols. The top of bi-door is usually open, the bottom usually closed. As it is located on a fairly high-traffic road, I thought it was a sort of stall to sale wares. But if you poke your head in, you will see a bed, a child lounging on it, and parents in the kitchen behind. I bought a rock from in front.
+
+Around 5pm I was watching the tide come in (apparently, daily). Some people were wearing wet-suits (like surfers) and some just swim trunks. I struck up a conversation with a woman and asked about the wet suits. Turns out is it (1) for parents who are too lazy to apply sun-block to their kids and (2) to keep body temperature up. I looked out over the harbour – at this time of day it is also a beach. I decided I might want to take a dip. Why not? But then my brain immediately want to procrastination / scaredy-cat mode,<a href="#fn:2" id="fnref:2" title="see footnote" class="footnote"><sup>2</sup></a> But then I said to myself: “Fuck it. Lets do this now.” So I walked back, put on my swim-trunks, grabbed a towel and headed out.<a href="#fn:3" id="fnref:3" title="see footnote" class="footnote"><sup>3</sup></a> I made it about 10 feet before turning back. I see why they wear wet-suits.
+
+## Day 4 {#day4}
+
+Today is CARNIVAL DAY!
+
+I don’t know what that is. Lets find out! <a href="#fn:4" id="fnref:4" title="see footnote" class="footnote"><sup>4</sup></a>
+
+…
+
+The first thing carnival day means is *parade*. I saw more overalls than fake parrots, and more pirates than overalls.
+
+The second thing it means is *sand-castle competition*.
+
+<figure>
+<a href="../../20230805_130722.jpg"><img src="../../20230805_130722.jpg" alt="A spiral sculpted in the sand, surrounded by bare feet" loading="lazy"></a>
+<figcaption>Not the winning entry.</figcaption>
+</figure>
+
+## Day 5 {#day5}
+
+Boat ride!
+
+While waiting for the boat to arrive at the doc (yes, I was actually early for once!) I saw lots of kids in wet-suits jumping from the barrier walls into the sea. They all said ‘hi’ to each other. Do they live here? Where do they go to school? Or are under-ten-year olds just naturally friendly to one another?
+
+<figure>
+<a href="../../20230807_113100.jpg"><img src="../../20230807_113100.jpg" alt="Scott in a broad-brimmed hat on the boat" loading="lazy"></a>
+<figcaption>Check out that sun hat!</figcaption>
+</figure>
+
+Vertigo-inducing clouds, from the boat:
+
+<video controls preload="metadata" aria-label="Clouds from the boat" src="../../mouseHoueClouds-Fast.mov"></video>
+
+[Open the original film](../../mouseHoueClouds-Fast.mov){.film}
+
+## Day 6 {#day6}
+
+1. Today was sunny and everyone was out. Most have dogs.
+1. All the roads are also walk-ways. They are very narrow and bendy. Cars and people sometimes take turns.
+1. Seagulls (or cormorants?) are everywhere. I don’t mind their squawks, but I see how it would bother some.
+1. All the cottages have names, mostly nautical themed like “Pilot’s Cabin” or “Harbor End.” The cottage I am stay at is called “Bird House,” perhaps because there is a balcony on the top floor. I love it.
+
+<figure>
+<a href="../../IMG_2330.JPG"><img src="../../IMG_2330.JPG" alt="The sea beyond the slate roofs, seen from the Bird House balcony" loading="lazy"></a>
+<figcaption>View from the Bird House</figcaption>
+</figure>
+
+Random musings from a mouse:
+
+I also discovered a crazy-cool foot-path. But not one like I’ve seen before. It was like something out of the TV show ‘Lost.’ Lush and green and overgrown and rushing water and seemingly inexplicable non-human-made-looking constructions.
+
+<video controls preload="metadata" aria-label="The overgrown footpath" src="../../mouseHoleLostFast.mov"></video>
+
+[Open the original film](../../mouseHoleLostFast.mov){.film}
+
+It has been so long since I had a vacation (a.k.a. went on holiday). Before I left I was worried I might have forgotten how to ‘go on holiday.’ But I got back into it quickly. I really like it: it is like re-focusing all my attention on doing/ achieving things, but not for work. I basically always work on academic stuff (or work on things that I can convince myself are academic so as to really procrastinate e.g. ‘researching how to be more efficient at research.’ Ha!). And I always have a perpetual ‘to do’ list that seems to only get longer. But now my to do lists are things like: ‘post cards’; ‘figure out where to buy fresh vegetables’; book a boat ride to see local wildlife. A really, really nice change of pace!
+
+Plus: right now I’m sitting on a balcony looking at an amazing view, with a cool breeze gently coming and going.
+
+-Scott (currently a mouse)
+
+<div class="footnotes">
+<hr />
+<ol>
+
+<li id="fn:1">
+<p> Most all cottages I’ve seen here are named. Mostly nautical themed, like “Pilot’s Quarters” or “Harbours End,” Etc. It is also the case that most doors are those lovely bi-doors where the top can open separately than the bottom. <a href="#fnref:1" title="return to body" class="reversefootnote"> ↩</a></p>
+</li>
+
+<li id="fn:2">
+<p>Making deals with myself: “maybe I’ll take a dip tomorrow or over the weekend.” <a href="#fnref:2" title="return to body" class="reversefootnote"> ↩</a></p>
+</li>
+
+<li id="fn:3">
+<p>I am not currently thrilled with the shape of my body, but I took off my glasses so I couldn’t see anything anyways, ha! <a href="#fnref:3" title="return to body" class="reversefootnote"> ↩</a></p>
+</li>
+
+<li id="fn:4">
+<p> My sandals are still sandy from my ‘brave’ day three dip in the harbour. So I am wearing socks with them. I feel like a gross version of a German tourist. <a href="#fnref:4" title="return to body" class="reversefootnote"> ↩</a></p>
+</li>
+
+</ol>
+</div>

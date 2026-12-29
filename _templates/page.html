@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$pagetitle$ · Scott Moser</title>
+<meta name="author" content="Scott Moser">
+<link rel="stylesheet" href="$prefix$assets/tufte.css">
+<link rel="stylesheet" href="$prefix$assets/notes.css">
+$if(homepage)$
+<script>
+// Old links to days and footnotes in the original travelogue.
+if (/^#(traveltomousehole|day[1-6]|fn(ref)?:[1-4])$$/.test(location.hash))
+  location.replace("travel/mousehole/" + location.hash);
+</script>
+$endif$
+</head>
+<body>
+<a class="skip" href="#main">Skip to text</a>
+<header class="mast">
+$if(homepage)$
+<span>Scott Moser</span>
+$else$
+<a href="$prefix$index.html">Scott Moser</a>
+<nav aria-label="Breadcrumb"><a href="$prefix$index.html#travel">Travel</a>$if(essay)$ <span> / </span> <a href="../index.html">Hendricks County</a>$endif$</nav>
+$endif$
+</header>
+<main id="main">
+<article$if(homepage)$ class="home"$endif$>
+$if(place)$<p class="place">$place$</p>$endif$
+<h1 id="$headingid$">$title$</h1>
+$if(subtitle)$<p class="subtitle">$subtitle$</p>$endif$
+$body$
+</article>
+</main>
+$if(homepage)$
+$else$
+<footer><a href="$prefix$index.html#travel">← All travel</a><a href="#main">Back to top ↑</a></footer>
+$endif$
+</body>
+</html>

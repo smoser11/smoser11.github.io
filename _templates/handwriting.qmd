@@ -1,0 +1,8 @@
+[![Caption for the handwritten page.](images/page.jpg){fig-alt="Description of the handwritten page"}](images/page.jpg)
+
+<details>
+<summary>Read the transcription</summary>
+
+> Transcribe the page here.
+
+</details>

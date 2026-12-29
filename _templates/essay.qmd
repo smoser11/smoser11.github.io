@@ -1,0 +1,15 @@
+---
+title: "Essay title"
+headingid: essay
+place: Hendricks County, Indiana
+prefix: ../../../
+essay: true
+---
+
+Opening paragraph.
+
+::: {.column-margin}
+A comment on the paragraph that follows.
+:::
+
+The paragraph being commented on.
